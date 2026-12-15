@@ -39,7 +39,7 @@ HALLOWEAN_VAE_PATH = r"D:\project\haunted_escape_room_backend\assets\ghost\hallo
 
 # Target resolution: 720p (1280×720)
 TARGET_WIDTH = 1280
-TARGET_HEIGHT = 720
+TARGET_HEIGHT = 72
 
 # VAE/training hyperparameters
 LATENT_DIM = 256
